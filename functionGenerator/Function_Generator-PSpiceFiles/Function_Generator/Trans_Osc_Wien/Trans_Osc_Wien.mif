@@ -1,0 +1,4 @@
+ lib=c:\cadence\spb_17.2\tools\PSpice\Library\diode.lib, offset=7370, size=156
+ lib=c:\cadence\spb_17.2\tools\PSpice\Library\opamp.lib, offset=97610, size=417
+ lib=c:\cadence\spb_17.2\tools\PSpice\Library\breakout.lib, offset=9201, size=133
+ lib=c:\cadence\spb_17.2\tools\PSpice\Library\opamp.lib, offset=96448, size=1161

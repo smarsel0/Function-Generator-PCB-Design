@@ -1,0 +1,98 @@
+
+**** 02/12/25 10:11:28 ****** PSpice 17.2.0 (March 2016) ****** ID# 0 ********
+
+ ** Profile: "Function_Generator-Trans_Osc_Wien"  [ W:\CUARTO\dselec\functionGenerator\function_generator-pspicefiles\function_genera
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Trans_Osc_Wien.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of W:\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 120ms 0 10u SKIPBP 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Function_Generator.net" 
+
+
+
+**** INCLUDING Function_Generator.net ****
+* source FUNCTION_GENERATOR
+R_Osc_Wien_R8         0 Osc_Wien_N00186  10k TC=0,0 
+R_Osc_Wien_R9         Osc_Wien_N00186 Osc_Wien_N00174  22k TC=0,0 
+R_Osc_Wien_R7         Osc_Wien_N00186 Osc_Wien_N00278  220k TC=0,0 
+X_Osc_Wien_U1D         Osc_Wien_N00493 Osc_Wien_N00186 VCC VSS Osc_Wien_N00174
++  TL084
+R_Osc_Wien_R10         Osc_Wien_N00174 SINUS  2k TC=0,0 
+R_Osc_Wien_R11         0 SINUS  1k TC=0,0 
+D_Osc_Wien_D1         Osc_Wien_N00278 Osc_Wien_N00174 D1N3063 
+D_Osc_Wien_D2         Osc_Wien_N00174 Osc_Wien_N00278 D1N3063 
+X_Osc_Wien_R12         0 Osc_Wien_N00493 Osc_Wien_N00493 POT PARAMS: SET=
++ {CursorOsc} VALUE=15.9K
+X_Osc_Wien_R13         Osc_Wien_N00505 Osc_Wien_N00493 Osc_Wien_N00493 POT
++  PARAMS: SET={CursorOsc} VALUE=15.9k
+C_Osc_Wien_C11         0 Osc_Wien_N16691  10n  TC=0,0 
+C_Osc_Wien_C12         0 Osc_Wien_N16679  1n  TC=0,0 
+C_Osc_Wien_C1         Osc_Wien_N00505 Osc_Wien_N16978  10n  TC=0,0 
+C_Osc_Wien_C13         Osc_Wien_N00505 Osc_Wien_N16966  10n  TC=0,0 
+V_V1         VCC 0 12V
+V_V2         0 VSS 12V
+R_Comp_R3         Comp_N01319 SQUARE  2k TC=0,0 
+X_Comp_U1B         0 SINUS VCC VSS Comp_N01319 TL084
+R_Comp_R4         0 SQUARE  1k TC=0,0 
+R_Int_R6         SQUARE Int_N00229  10k TC=0,0 
+R_Int_R5         Int_N00229 Int_N00295  100k TC=0,0 
+R_Int_Amp_I_R2         0 Int_Amp_I_N01009  1k TC=0,0 
+X_Int_Amp_I_U1A         Int_N00295 Int_Amp_I_N01009 VCC VSS TRIANGLE TL084
+X_Int_Amp_I_R1         Int_Amp_I_N01009 Int_Amp_I_N01009 TRIANGLE POT PARAMS:
++  SET={CursorInt} VALUE=10K
+X_Int_U1C         0 Int_N00229 VCC VSS Int_N00295 TL084
+C_Int_C4         Int_N10488 Int_N00295  159n  TC=0,0 
+C_Int_C5         Int_N10500 Int_N00295  1.59n  TC=0,0 
+C_Int_C6         Int_N10512 Int_N00295  15.9n  TC=0,0 
+.PARAM  cursorosc=0.0 cursorint=0.5
+
+**** RESUMING Trans_Osc_Wien.cir ****
+.END
+
+ERROR(ORPSIM-15141): Less than 2 connections at node Osc_Wien_N16691.
+
+ERROR(ORPSIM-15141): Less than 2 connections at node Osc_Wien_N16679.
+
+ERROR(ORPSIM-15141): Less than 2 connections at node Osc_Wien_N16978.
+
+ERROR(ORPSIM-15141): Less than 2 connections at node Osc_Wien_N16966.
+
+ERROR(ORPSIM-15141): Less than 2 connections at node Int_N10488.
+
+ERROR(ORPSIM-15141): Less than 2 connections at node Int_N10500.
+
+ERROR(ORPSIM-15141): Less than 2 connections at node Int_N10512.
+
+ERROR(ORPSIM-15142): Node Osc_Wien_N16691 is floating
+
+ERROR(ORPSIM-15142): Node Osc_Wien_N16679 is floating
+
+ERROR(ORPSIM-15142): Node Osc_Wien_N16978 is floating
+
+ERROR(ORPSIM-15142): Node Osc_Wien_N16966 is floating
+
+ERROR(ORPSIM-15142): Node Int_N10488 is floating
+
+ERROR(ORPSIM-15142): Node Int_N10500 is floating
+
+ERROR(ORPSIM-15142): Node Int_N10512 is floating
+

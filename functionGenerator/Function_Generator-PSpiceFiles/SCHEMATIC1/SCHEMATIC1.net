@@ -1,0 +1,13 @@
+* source FUNCTION_GENERATOR
+R_Osc_Wien_R1         0 Osc_Wien_N00186  10k TC=0,0 
+R_Osc_Wien_R2         Osc_Wien_N00186 OUT  22k TC=0,0 
+R_Osc_Wien_R3         Osc_Wien_N00186 Osc_Wien_N00278  220k TC=0,0 
+R_Osc_Wien_R4         Osc_Wien_N00493 Osc_Wien_N00505  15.9k TC=0,0 
+R_Osc_Wien_R5         0 Osc_Wien_N00493  15.9k TC=0,0 
+D_Osc_Wien_D1         Osc_Wien_N00278 OUT D1N3063 
+D_Osc_Wien_D2         OUT Osc_Wien_N00278 D1N3063 
+C_Osc_Wien_C1         Osc_Wien_N00505 OUT  10n  TC=0,0 
+C_Osc_Wien_C2         0 Osc_Wien_N00493  10n  TC=0,0 
+X_Osc_Wien_U2         Osc_Wien_N00493 Osc_Wien_N00186 VCC VSS OUT LM741
+V_V1         VCC 0 12V
+V_V2         0 VSS 12V

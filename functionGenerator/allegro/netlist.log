@@ -1,0 +1,14 @@
+{ Using PSTWRITER 17.2.0 d001Feb-12-2025 at 17:09:39 }
+
+#1 WARNING(ORCAP-36050): No pins are present in 1. Ignoring this component in netlist.
+#2 WARNING(ORCAP-36006): Part Name "100SP1T1B4M2QE_SW100SP1T1B4M2QE_100SP1T1B4M2QE" is renamed to "100SP1T1B4M2QE_SW100SP1T1B4M2QE".
+INFO(ORCAP-36080): Scanning netlist files ...
+
+Loading... W:\CUARTO\DSELEC\FUNCTIONGENERATOR\allegro/pstchip.dat
+
+Loading... W:\CUARTO\DSELEC\FUNCTIONGENERATOR\allegro/pstchip.dat
+
+Loading... W:\CUARTO\DSELEC\FUNCTIONGENERATOR\allegro/pstchip.dat
+
+Loading... W:\CUARTO\DSELEC\FUNCTIONGENERATOR\allegro/pstxnet.dat
+packaging the design view...

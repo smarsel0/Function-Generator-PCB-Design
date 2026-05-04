@@ -1,0 +1,68 @@
+\t (00:00:07) allegro 17.2 S056 Windows SPB 64-bit Edition
+\t (00:00:07)     Journal start - Tue Feb 18 19:23:47 2025
+\t (00:00:07)         Host=DISE15 User=smarsel Pid=6616 CPUs=12
+\t (00:00:07) CmdLine= C:\Cadence\SPB_17.2\tools\bin\allegro.exe
+\t (00:00:07) 
+   (00:00:07) Loading axlcore.cxt 
+\t (00:00:10) Opening existing design...
+\i (00:00:10) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged FUNCTION_GENERATOR_v8_Drill_Files
+\d (00:00:10) Design opened: W:/CUARTO/dselec/functionGenerator/allegro/FUNCTION_GENERATOR_v8_Drill_Files.brd
+\i (00:00:10) trapsize 5949
+\i (00:00:10) trapsize 6213
+\i (00:00:11) trapsize 5949
+\i (00:00:11) trapsize 5949
+\i (00:00:11) trapsize 3757
+\i (00:00:11) etchedit 
+\i (00:00:15) open 
+\i (00:00:25) fillin "FUNCTION_GENERATOR_v2_rutado.brd"
+\t (00:00:25) Opening existing design...
+\t (00:00:25) Grids are drawn 200.00, 200.00 apart for enhanced viewing.
+\i (00:00:25) trapsize 1851
+\d (00:00:25) Design opened: W:/CUARTO/dselec/functionGenerator/allegro/FUNCTION_GENERATOR_v2_rutado.brd
+\i (00:00:25) etchedit 
+\i (00:00:40) open 
+\i (00:00:57) fillin "FUNCTION_GENERATOR_v3_planos.brd"
+\t (00:00:57) Opening existing design...
+\t (00:00:58) Grids are drawn 200.00, 200.00 apart for enhanced viewing.
+\i (00:00:58) trapsize 1851
+\d (00:00:58) Design opened: W:/CUARTO/dselec/functionGenerator/allegro/FUNCTION_GENERATOR_v3_planos.brd
+\i (00:00:58) etchedit 
+\i (00:01:05) status 
+\i (00:01:05) etchedit 
+\i (00:01:09) setwindow form.status
+\i (00:01:09) FORM status drc_update  
+\t (00:01:09) Running DRC, wait...
+\t (00:01:09) Performing DRC...
+\t (00:01:09) Multithreaded DRC update (12 threads).
+\t (00:01:09) No DRC errors detected.
+\t (00:01:09) DRC done.
+\i (00:01:10) FORM status done  
+\i (00:01:21) setwindow pcb
+\i (00:01:21) reports 'Waived Design Rules Check Report' 
+\i (00:01:21) etchedit 
+\i (00:01:22) setwindow text
+\i (00:01:22) close
+\i (00:01:26) reports 
+\i (00:01:26) QtSignal StdRep StdRepAvailableReports currentRowChanged 0
+\i (00:01:26) etchedit 
+\i (00:01:34) reports 'Unconnected Pins Report' 
+\i (00:01:34) etchedit 
+\i (00:01:35) setwindow text
+\i (00:01:35) close
+\i (00:05:07) QtSignal CVPLayerGrid CVPBoxAllTop clicked false
+\i (00:05:13) QtSignal CVPLayerGrid CVPBoxAllTop clicked true
+\i (00:05:15) QtSignal CVPLayerGrid CVPBoxAllBottom clicked false
+\i (00:05:19) QtSignal CVPLayerGrid CVPBoxAllTop clicked false
+\i (00:05:21) QtSignal CVPLayerGrid CVPBoxAllBottom clicked true
+\i (00:05:21) QtSignal CVPLayerGrid CVPBoxAllTop clicked true
+\i (00:08:42) QtSignal CVPLayerGrid CVPBoxAllTop clicked false
+\i (00:08:49) QtSignal CVPLayerGrid CVPBoxAllBottom clicked false
+\i (00:08:50) QtSignal CVPLayerGrid CVPBoxAllTop clicked true
+\i (00:09:04) reports 'Via List by Net Report' 
+\i (00:09:04) etchedit 
+\i (00:09:06) setwindow text
+\i (00:09:06) close
+\i (00:11:15) exit 
+\e (00:11:15) Do you want to save the changes you made to FUNCTION_GENERATOR_v3_planos.brd?
+\i (00:11:17) fillin no 
+\t (00:11:18)     Journal end - Tue Feb 18 19:34:58 2025

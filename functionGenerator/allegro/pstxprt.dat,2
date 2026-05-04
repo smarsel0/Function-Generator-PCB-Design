@@ -1,0 +1,341 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 17.2.0 d001Feb-12-2025 at 12:43:40 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='FUNCTION_GENERATOR';
+ POST_TIME='Jun 11 2019 10:57:24';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'C_CAP600_100N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INS10743@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):ins10743@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_ins10743@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C10 'C_CAP600_1N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS16941@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins16941@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins16941@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C11 'C_CAP600_10N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS16777@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins16777@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins16777@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C2 'C_CAP600_100N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INS10864@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):ins10864@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_ins10864@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C3 'C_CAP600_100N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):COMP@FUNCTION_GENERATOR.COMPARADOR(SCH_1):INS10765@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):comp@function_generator.comparador(sch_1):ins10765@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_comp@function_generator.comparador(sch_1):page1_ins10765@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C4 'C_CAP600_100N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):COMP@FUNCTION_GENERATOR.COMPARADOR(SCH_1):INS10816@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):comp@function_generator.comparador(sch_1):ins10816@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_comp@function_generator.comparador(sch_1):page1_ins10816@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C5 'C_CAP600_159N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):INS10406@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):ins10406@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_ins10406@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C6 'C_CAP600_15.9N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):INS10466@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):ins10466@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_ins10466@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C7 'C_CAP600_1.59N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):INS10436@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):ins10436@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_ins10436@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C8 'C_CAP600_1N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS17316@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins17316@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins17316@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C9 'C_CAP600_10N':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS17367@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins17367@analog.\c.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins17367@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D1 'D1N3063_TO46_D_D1N3063':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS9338@DIODE.D1N3063.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins9338@diode.\d1n3063.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins9338@diode.\d1n3063.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D2 'D1N3063_TO46_D_D1N3063':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS9381@DIODE.D1N3063.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins9381@diode.\d1n3063.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins9381@diode.\d1n3063.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J1 'CON6_1_CONN6_CON6':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INS6253@FUNCTION_GENERATOR.CON6_1.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):ins6253@function_generator.\con6_1.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_ins6253@function_generator.\con6_1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R1 'POT_POT_1K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):AMP_I@FUNCTION_GENERATOR.AMPLIFICADOR_TRIANGULAR(SCH_1):INS10399@BREAKOUT.POT.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):amp_i@function_generator.amplificador_triangular(sch_1):ins10399@breakout.\pot.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_amp_i@function_generator.amplificador_triangular(sch_1):page1_ins10399@breakout.\pot.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R10 'R_RES400_2K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS9020@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins9020@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins9020@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R11 'R_RES400_1K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS9045@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins9045@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins9045@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R12 'POT_POT_15.9K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS10901@BREAKOUT.POT.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins10901@breakout.\pot.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins10901@breakout.\pot.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R13 'POT_POT_15.9K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS11064@BREAKOUT.POT.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins11064@breakout.\pot.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins11064@breakout.\pot.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R2 'R_RES400_1K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):AMP_I@FUNCTION_GENERATOR.AMPLIFICADOR_TRIANGULAR(SCH_1):INS1063@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):amp_i@function_generator.amplificador_triangular(sch_1):ins1063@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_amp_i@function_generator.amplificador_triangular(sch_1):page1_ins1063@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R3 'R_RES400_2K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):COMP@FUNCTION_GENERATOR.COMPARADOR(SCH_1):INS1303@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):comp@function_generator.comparador(sch_1):ins1303@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_comp@function_generator.comparador(sch_1):page1_ins1303@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R4 'R_RES400_1K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):COMP@FUNCTION_GENERATOR.COMPARADOR(SCH_1):INS8741@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):comp@function_generator.comparador(sch_1):ins8741@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_comp@function_generator.comparador(sch_1):page1_ins8741@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R5 'R_RES400_100K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):INS652@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):ins652@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_ins652@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R6 'R_RES400_10K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):INS60@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):ins60@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_ins60@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R7 'R_RES400_220K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS117@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins117@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins117@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R8 'R_RES400_10K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS85@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins85@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins85@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R9 'R_RES400_22K':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS101@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins101@analog.\r.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins101@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ S1 'SP3T_OS102011MS8QP1_SP3T':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):INS10374@OS103011MS8QP1.SP3T.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):ins10374@os103011ms8qp1.\sp3t.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_ins10374@os103011ms8qp1.\sp3t.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ S2 '100SP1T1B4M2QE_SW100SP1T1B4M2QE':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS16403@100SP1T1B4M2QE.100SP1T1B4M2QE.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins16403@\100sp1t1b4m2qe\.\100sp1t1b4m2qe.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins16403@\100sp1t1b4m2qe\.\100sp1t1b4m2qe.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ S3 '100SP1T1B4M2QE_SW100SP1T1B4M2QE':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS16421@100SP1T1B4M2QE.100SP1T1B4M2QE.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins16421@\100sp1t1b4m2qe\.\100sp1t1b4m2qe.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins16421@\100sp1t1b4m2qe\.\100sp1t1b4m2qe.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U1 'TL084_DIP14_3_TL084':;
+
+SECTION_NUMBER 1
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):AMP_I@FUNCTION_GENERATOR.AMPLIFICADOR_TRIANGULAR(SCH_1):INS1955@OPAMP.TL084.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):amp_i@function_generator.amplificador_triangular(sch_1):ins1955@opamp.\tl084.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_amp_i@function_generator.amplificador_triangular(sch_1):page1_ins1955@opamp.\tl084.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='A';
+
+SECTION_NUMBER 2
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):COMP@FUNCTION_GENERATOR.COMPARADOR(SCH_1):INS8696@OPAMP.TL084.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):comp@function_generator.comparador(sch_1):ins8696@opamp.\tl084.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_comp@function_generator.comparador(sch_1):page1_ins8696@opamp.\tl084.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='B';
+
+SECTION_NUMBER 3
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):INT@FUNCTION_GENERATOR.INTEGRADOR(SCH_1):INS8699@OPAMP.TL084.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):int@function_generator.integrador(sch_1):ins8699@opamp.\tl084.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_int@function_generator.integrador(sch_1):page1_ins8699@opamp.\tl084.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='C';
+
+SECTION_NUMBER 4
+ '@FUNCTION_GENERATOR.FUNCTION_GENERATOR(SCH_1):OSC_WIEN@FUNCTION_GENERATOR.OSCILADOR_WIEN(SCH_1):INS8844@OPAMP.TL084.NORMAL(CHIPS)':
+ C_PATH='@function_generator.function_generator(sch_1):osc_wien@function_generator.oscilador_wien(sch_1):ins8844@opamp.\tl084.normal\(chips)',
+ P_PATH='@function_generator.function_generator(sch_1):page1_osc_wien@function_generator.oscilador_wien(sch_1):page1_ins8844@opamp.\tl084.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='D';
+
+END.

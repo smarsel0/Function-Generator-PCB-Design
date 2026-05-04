@@ -1,0 +1,19 @@
+** Profile: "Function_Generator-Trans_Osc_Wien"  [ W:\CUARTO\dselec\functionGenerator\function_generator-pspicefiles\function_generator\trans_osc_wien.sim ] 
+
+** Creating circuit file "Trans_Osc_Wien.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of W:\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 120ms 0 10u SKIPBP 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\Function_Generator.net" 
+
+
+.END

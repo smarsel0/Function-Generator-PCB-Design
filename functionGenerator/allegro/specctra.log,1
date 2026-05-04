@@ -1,0 +1,58 @@
+# 
+# ===============================================================================
+#                               Allegro PCB Router                               
+# Copyright 1990-2010 Cadence Design Systems, Inc.  All Rights Reserved.
+# ===============================================================================
+# 
+# Software licensed for sale by Cadence Design Systems, Inc.
+# Current time = Wed Feb 12 18:22:02 2025
+# 
+# Allegro PCB Router v17-2-51 made 2019/01/15 at 11:46:29
+# Running on: microe13, OS Version: WindowsNT 6.2.9200, Architecture: Intel Pentium II, III, or 4
+# Licensing: The program will not obey any unlicensed rules
+# No graphics will be displayed.
+# Design Name W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v3_planos.dsn
+# Batch File Name: pasde.do
+# Did File Name: W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro/specctra.did
+# Current time = Wed Feb 12 18:22:07 2025
+# PCB W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro
+# Master Unit set up as: MIL 1000
+# PCB Limits xlo=-950.0000 ylo=197.5000 xhi=3450.0000 yhi=3552.5000
+# Total 24 Images Consolidated.
+# Via VIA26 z=1, 2 xlo=-13.0000 ylo=-13.0000 xhi= 13.0000 yhi= 13.0000
+# 
+#    VIA     TOP  BOTTOM
+# 
+#    TOP  ------  VIA26 
+# BOTTOM  VIA26   ------
+# 
+# Wires Processed 175, Vias Processed 3
+# Using colormap in design file.
+# Layers Processed: Signal Layers 2
+# Components Placed 33, Images Processed 41, Padstacks Processed 14
+# Nets Processed 22, Net Terminals 188
+# PCB Area=12200000.000  EIC=6  Area/EIC=2033333.333  SMDs=0
+# Total Pin Count: 89
+# Signal Connections Created 0
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Layer BOTTOM Vert Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v3_planos.dsn
+# Nets 22 Connections 163 Unroutes 0
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 11, at vias 2 Total Vias 3
+# Percent Connected  100.00
+# Manhattan Length 49924.3000 Horizontal 27018.1850 Vertical 22906.1150
+# Routed Length 47619.8642 Horizontal 31008.7600 Vertical 23179.9200
+# Ratio Actual / Manhattan   0.9538
+# Unconnected Length   0.0000 Horizontal   0.0000 Vertical   0.0000
+# Total Conflicts: 0 (Cross: 0, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Loading Do File pasde.do ...
+# Loading Do File W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v3_planos_rules.do ...
+# Colormap Written to File _notify.std
+# Enter command <quit

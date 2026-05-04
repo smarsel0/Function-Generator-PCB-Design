@@ -1,0 +1,193 @@
+
+**** 02/03/25 11:14:31 ****** PSpice 17.2.0 (March 2016) ****** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Trans_Osc_Wien"  [ W:\CUARTO\dselec\functionGenerator\Function_Generator-PSpiceFiles\SCHEMATIC1\Trans_Osc_Wi
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Trans_Osc_Wien.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of W:\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 120ms 0 10u 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source FUNCTION_GENERATOR
+R_Osc_Wien_R1         0 Osc_Wien_N00186  10k TC=0,0 
+R_Osc_Wien_R2         Osc_Wien_N00186 OUT  22k TC=0,0 
+R_Osc_Wien_R3         Osc_Wien_N00186 Osc_Wien_N00278  220k TC=0,0 
+R_Osc_Wien_R4         Osc_Wien_N00493 Osc_Wien_N00505  15.9k TC=0,0 
+R_Osc_Wien_R5         0 Osc_Wien_N00493  15.9k TC=0,0 
+D_Osc_Wien_D1         Osc_Wien_N00278 OUT D1N3063 
+D_Osc_Wien_D2         OUT Osc_Wien_N00278 D1N3063 
+C_Osc_Wien_C1         Osc_Wien_N00505 OUT  10n  TC=0,0 
+C_Osc_Wien_C2         0 Osc_Wien_N00493  10n  TC=0,0 
+X_Osc_Wien_U2         Osc_Wien_N00493 Osc_Wien_N00186 VCC VSS OUT LM741
+V_V1         VCC 0 12V
+V_V2         0 VSS 12V
+
+**** RESUMING Trans_Osc_Wien.cir ****
+.END
+
+**** 02/03/25 11:14:31 ****** PSpice 17.2.0 (March 2016) ****** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Trans_Osc_Wien"  [ W:\CUARTO\dselec\functionGenerator\Function_Generator-PSpiceFiles\SCHEMATIC1\Trans_Osc_Wi
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               D1N3063         X_Osc_Wien_U2.x_lm741.dx 
+          IS    2.989000E-09  800.000000E-18 
+           N    1.704                        
+         ISR  100.000000E-12                 
+         IKF   26.84                         
+          BV   75                            
+         IBV    5.000000E-06                 
+          RS    3.886           1            
+          TT    5.771000E-09                 
+         CJO    2.000000E-12                 
+          VJ     .75                         
+           M     .3333                       
+
+
+               X_Osc_Wien_U2.x_lm741.dy 
+          IS  800.000000E-18 
+          RS    1.000000E-03 
+         CJO   10.000000E-12 
+
+
+**** 02/03/25 11:14:31 ****** PSpice 17.2.0 (March 2016) ****** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Trans_Osc_Wien"  [ W:\CUARTO\dselec\functionGenerator\Function_Generator-PSpiceFiles\SCHEMATIC1\Trans_Osc_Wi
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_Osc_Wien_U2.x_lm741.qx 
+               NPN             
+       LEVEL    1            
+          IS  800.000000E-18 
+          BF   93.75         
+          NF    1            
+          BR    1            
+          NR    1            
+         ISS    0            
+          RE    0            
+          RC    0            
+         CJE    0            
+         VJE     .75         
+         CJC    0            
+         VJC     .75         
+         MJC     .33         
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          KF    0            
+          AF    1            
+          CN    2.42         
+           D     .87         
+
+
+**** 02/03/25 11:14:31 ****** PSpice 17.2.0 (March 2016) ****** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Trans_Osc_Wien"  [ W:\CUARTO\dselec\functionGenerator\Function_Generator-PSpiceFiles\SCHEMATIC1\Trans_Osc_Wi
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  OUT)    -.0022  (  VCC)   12.0000  (  VSS)  -12.0000                         
+
+(Osc_Wien_N00186)    -.0012           (Osc_Wien_N00278)    -.0013               
+
+(Osc_Wien_N00493)    -.0013           (Osc_Wien_N00505)    -.0013               
+
+(X_Osc_Wien_U2.x_lm741.6) 211.2E-09   (X_Osc_Wien_U2.x_lm741.7)    -.0022       
+
+(X_Osc_Wien_U2.x_lm741.8)    -.0022   (X_Osc_Wien_U2.x_lm741.9)    0.0000       
+
+(X_Osc_Wien_U2.x_lm741.10)    -.6089  (X_Osc_Wien_U2.x_lm741.11)   11.9600      
+
+(X_Osc_Wien_U2.x_lm741.12)   11.9600  (X_Osc_Wien_U2.x_lm741.13)    -.5951      
+
+(X_Osc_Wien_U2.x_lm741.14)    -.5951  (X_Osc_Wien_U2.x_lm741.53)   11.0000      
+
+(X_Osc_Wien_U2.x_lm741.54)  -11.0000  (X_Osc_Wien_U2.x_lm741.90)-45.07E-06      
+
+(X_Osc_Wien_U2.x_lm741.91)   40.0000  (X_Osc_Wien_U2.x_lm741.92)  -40.0000      
+
+(X_Osc_Wien_U2.x_lm741.99)    0.0000  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -1.337E-03
+    V_V2        -1.337E-03
+    X_Osc_Wien_U2.x_lm741.vb   2.112E-12
+    X_Osc_Wien_U2.x_lm741.vc   1.100E-11
+    X_Osc_Wien_U2.x_lm741.ve   1.250E-11
+    X_Osc_Wien_U2.x_lm741.vlim  -4.507E-08
+    X_Osc_Wien_U2.x_lm741.vlp  -4.000E-11
+    X_Osc_Wien_U2.x_lm741.vln  -4.000E-11
+
+    TOTAL POWER DISSIPATION   3.21E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 02/03/25 11:14:31 ****** PSpice 17.2.0 (March 2016) ****** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Trans_Osc_Wien"  [ W:\CUARTO\dselec\functionGenerator\Function_Generator-PSpiceFiles\SCHEMATIC1\Trans_Osc_Wi
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  License check-out time            =       18.05
+  Total job time (using Solver 1)   =         .58
+

@@ -1,0 +1,662 @@
+# 
+# ===============================================================================
+#                               Allegro PCB Router                               
+# Copyright 1990-2010 Cadence Design Systems, Inc.  All Rights Reserved.
+# ===============================================================================
+# 
+# Software licensed for sale by Cadence Design Systems, Inc.
+# Current time = Wed Feb 12 18:58:23 2025
+# 
+# Allegro PCB Router v17-2-51 made 2019/01/15 at 11:46:29
+# Running on: microe13, OS Version: WindowsNT 6.2.9200, Architecture: Intel Pentium II, III, or 4
+# Licensing: The program will not obey any unlicensed rules
+# No graphics will be displayed.
+# Design Name W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Batch File Name: pasde.do
+# Did File Name: W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro/specctra.did
+# Current time = Wed Feb 12 18:58:28 2025
+# PCB W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro
+# Master Unit set up as: MIL 1000
+# PCB Limits xlo=-950.0000 ylo=197.5000 xhi=3450.0000 yhi=3552.5000
+# Total 24 Images Consolidated.
+# Via VIA26 z=1, 2 xlo=-13.0000 ylo=-13.0000 xhi= 13.0000 yhi= 13.0000
+# 
+#    VIA     TOP  BOTTOM
+# 
+#    TOP  ------  VIA26 
+# BOTTOM  VIA26   ------
+# 
+# Wires Processed 0, Vias Processed 0
+# Using colormap in design file.
+# Layers Processed: Signal Layers 2
+# Components Placed 33, Images Processed 41, Padstacks Processed 14
+# Nets Processed 22, Net Terminals 81
+# PCB Area=12200000.000  EIC=6  Area/EIC=2033333.333  SMDs=0
+# Total Pin Count: 89
+# Signal Connections Created 59
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Layer BOTTOM Vert Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 22 Connections 59 Unroutes 59
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 0, at vias 0 Total Vias 0
+# Percent Connected    0.00
+# Manhattan Length 50856.3000 Horizontal 27584.2720 Vertical 23272.0280
+# Routed Length   0.0000 Horizontal   0.0000 Vertical   0.0000
+# Ratio Actual / Manhattan   0.0000
+# Unconnected Length 50856.3000 Horizontal 28756.3000 Vertical 22100.0000
+# Total Conflicts: 0 (Cross: 0, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Loading Do File pasde.do ...
+# Loading Do File W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado_rules.do ...
+# Colormap Written to File _notify.std
+# Enter command <# Loading Do File C:/Users/smarsel/AppData/Local/Temp/#Taaaacq11256.tmp ...
+# All Components Selected.
+# All Nets Selected.
+# Net 0 Unselected.
+set route_diagonal 0
+grid wire 0.010000 (direction x) (offset 0.000000)
+grid wire 0.010000 (direction y) (offset 0.000000)
+grid via 0.010000 (direction x) (offset 0.000000)
+grid via 0.010000 (direction y) (offset 0.000000)
+protect all wires
+# All Wires Protected.
+direction TOP horizontal
+select layer TOP
+unprotect layer_wires TOP
+# Wires on layer TOP were Unprotected.
+direction BOTTOM vertical
+unselect layer BOTTOM
+# <<WARNING:>> IRoute: Interactive layer(s) disabled for autorouting: BOTTOM
+unprotect layer_wires BOTTOM
+# Wires on layer BOTTOM were Unprotected.
+cost via -1
+# System default cost will be used.
+set turbo_stagger off
+limit outside -1
+rule pcb (patterns_allowed  trombone accordion)
+set pattern_stacking on
+rule pcb (sawtooth_amplitude -1 -1)
+rule pcb (sawtooth_gap -1)
+rule pcb (accordion_amplitude -1 -1)
+rule pcb (accordion_gap -1)
+rule pcb (trombone_run_length -1)
+rule pcb (trombone_gap -1)
+unprotect selected
+# All Selected Wires Unprotected.
+route 25 1
+# Command route detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command route will ignore pcb layer rule(s), mcm via rule(s)
+# Current time = Wed Feb 12 18:58:35 2025
+# 
+#    VIA     TOP  BOTTOM
+# 
+#    TOP  ------  VIA26 
+# BOTTOM  VIA26   ------
+# 
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Layer BOTTOM Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 22 Connections 59 Unroutes 59
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 0, at vias 0 Total Vias 0
+# Percent Connected    0.00
+# Manhattan Length 50856.3000 Horizontal 27584.2720 Vertical 23272.0280
+# Routed Length   0.0000 Horizontal   0.0000 Vertical   0.0000
+# Ratio Actual / Manhattan   0.0000
+# Unconnected Length 50856.3000 Horizontal 28756.3000 Vertical 22100.0000
+# Start Route Pass 1 of 25
+# Routing 48 wires.
+# Total Conflicts: 53 (Cross: 53, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 48 Successes 48 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:01
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 1 of 25
+# Start Route Pass 2 of 25
+# Routing 56 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 36 (Cross: 36, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 55 Successes 55 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Conflict Reduction  0.3208
+# End Pass 2 of 25
+# Start Route Pass 3 of 25
+# Routing 60 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 32 (Cross: 32, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 54 Successes 54 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Conflict Reduction  0.1111
+# End Pass 3 of 25
+# Start Route Pass 4 of 25
+# Routing 57 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 22 (Cross: 22, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 54 Successes 54 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Conflict Reduction  0.3125
+# End Pass 4 of 25
+# Start Route Pass 5 of 25
+# Routing 59 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# 15 bend points have been removed.
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# Total Conflicts: 12 (Cross: 12, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 54 Successes 54 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Conflict Reduction  0.4546
+# End Pass 5 of 25
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# Start Route Pass 6 of 25
+# Routing 26 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 7 (Cross: 7, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 25 Successes 25 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 6 of 25
+# Start Route Pass 7 of 25
+# Routing 11 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 1 (Cross: 1, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 11 Successes 11 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 7 of 25
+# Start Route Pass 8 of 25
+# Routing 4 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# 12 bend points have been removed.
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# Total Conflicts: 0 (Cross: 0, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 3 Successes 3 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 8 of 25
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:01
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Layer BOTTOM Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# ROUTING HISTORY ================================================================
+#     Pass     |   Conflicts |    |     |     |     |    |Red|      CPU Time     |
+#   Name   |No.| Cross| Clear|Fail|Unrte| Vias|XTalk|Len.| % |  Pass   |  Total  |
+#----------+---+------+------+----+-----+-----+-----+----+---+---------+---------|
+# Route    |  1|    53|     0|   0|   11|    0|    0|   0|  0|  0:00:00|  0:00:00|
+# Route    |  2|    36|     0|   0|   11|    0|    0|   0| 32|  0:00:00|  0:00:00|
+# Route    |  3|    32|     0|   0|   11|    0|    0|   0| 11|  0:00:00|  0:00:00|
+# Route    |  4|    22|     0|   0|   11|    0|    0|   0| 31|  0:00:00|  0:00:00|
+# Route    |  5|    12|     0|   0|   11|    0|    0|   0| 45|  0:00:00|  0:00:00|
+# Route    |  6|     7|     0|   0|   11|    0|    0|   0| 41|  0:00:00|  0:00:00|
+# Route    |  7|     1|     0|   0|   11|    0|    0|   0| 85|  0:00:00|  0:00:00|
+# Route    |  8|     0|     0|   0|   11|    0|    0|   0|100|  0:00:00|  0:00:00|
+# Conflicts between polygon wires and fixed objects:   0
+# Stub Violations:   0
+# Net Order Violations:   0
+# Diffpair Uncoupled Length Violations:   0
+# Diffpair Phase Tolerance  Violations:   0
+# Total layerset violations:   0
+# Total layerset violations (exclude Fanout/Stagger/XNet Short side):   0
+# Overall Routing Time: 0:00:00
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 22 Connections 59 Unroutes 11
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 11, at vias 0 Total Vias 0
+# Percent Connected   81.36
+# Manhattan Length 53841.9300 Horizontal 29209.0460 Vertical 24632.8840
+# Routed Length 74236.4711 Horizontal 40604.4300 Vertical 33646.1000
+# Ratio Actual / Manhattan   1.3788
+# Unconnected Length 7400.0000 Horizontal 4400.0000 Vertical 3000.0000
+clean 2
+# Command clean detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command clean will ignore pcb layer rule(s), mcm via rule(s)
+# Current time = Wed Feb 12 18:58:36 2025
+# 
+#    VIA     TOP  BOTTOM
+# 
+#    TOP  ------  VIA26 
+# BOTTOM  VIA26   ------
+# 
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Layer BOTTOM Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 22 Connections 59 Unroutes 11
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 11, at vias 0 Total Vias 0
+# Percent Connected   81.36
+# Manhattan Length 53841.9300 Horizontal 29209.0460 Vertical 24632.8840
+# Routed Length 74236.4711 Horizontal 40604.4300 Vertical 33646.1000
+# Ratio Actual / Manhattan   1.3788
+# Unconnected Length 7400.0000 Horizontal 4400.0000 Vertical 3000.0000
+# Start Clean Pass 1 of 2
+# Routing 59 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 0 (Cross: 0, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 58 Successes 58 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:01
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 1 of 2
+# Start Clean Pass 2 of 2
+# Routing 61 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# Total Conflicts: 0 (Cross: 0, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 11
+# Attempts 58 Successes 58 Failures 0 Vias 0
+# Cpu Time = 0:00:01  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 2 of 2
+# Cpu Time = 0:00:01  Elapsed Time = 0:00:01
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Layer BOTTOM Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# ROUTING HISTORY ================================================================
+#     Pass     |   Conflicts |    |     |     |     |    |Red|      CPU Time     |
+#   Name   |No.| Cross| Clear|Fail|Unrte| Vias|XTalk|Len.| % |  Pass   |  Total  |
+#----------+---+------+------+----+-----+-----+-----+----+---+---------+---------|
+# Route    |  1|    53|     0|   0|   11|    0|    0|   0|  0|  0:00:00|  0:00:00|
+# Route    |  2|    36|     0|   0|   11|    0|    0|   0| 32|  0:00:00|  0:00:00|
+# Route    |  3|    32|     0|   0|   11|    0|    0|   0| 11|  0:00:00|  0:00:00|
+# Route    |  4|    22|     0|   0|   11|    0|    0|   0| 31|  0:00:00|  0:00:00|
+# Route    |  5|    12|     0|   0|   11|    0|    0|   0| 45|  0:00:00|  0:00:00|
+# Route    |  6|     7|     0|   0|   11|    0|    0|   0| 41|  0:00:00|  0:00:00|
+# Route    |  7|     1|     0|   0|   11|    0|    0|   0| 85|  0:00:00|  0:00:00|
+# Route    |  8|     0|     0|   0|   11|    0|    0|   0|100|  0:00:00|  0:00:00|
+# Clean    |  9|     0|     0|   0|   11|    0|    0|   0|   |  0:00:00|  0:00:00|
+# Clean    | 10|     0|     0|   0|   11|    0|    0|   0|   |  0:00:01|  0:00:01|
+# Conflicts between polygon wires and fixed objects:   0
+# Stub Violations:   0
+# Net Order Violations:   0
+# Diffpair Uncoupled Length Violations:   0
+# Diffpair Phase Tolerance  Violations:   0
+# Total layerset violations:   0
+# Total layerset violations (exclude Fanout/Stagger/XNet Short side):   0
+# Overall Routing Time: 0:00:01
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 22 Connections 59 Unroutes 11
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 10, at vias 0 Total Vias 0
+# Percent Connected   81.36
+# Manhattan Length 54939.4300 Horizontal 29917.8600 Vertical 25021.5700
+# Routed Length 72579.9711 Horizontal 39425.9300 Vertical 33168.1000
+# Ratio Actual / Manhattan   1.3211
+# Unconnected Length 7400.0000 Horizontal 4400.0000 Vertical 3000.0000
+write routes (changed_only) (reset_changed) C:/Users/smarsel/AppData/Local/Temp/#Taaaacr11256.tmp
+# Routing Written to File C:/Users/smarsel/AppData/Local/Temp/#Taaaacr11256.tmp
+# Loading Do File C:/Users/smarsel/AppData/Local/Temp/#Taaaacu11256.tmp ...
+# All Components Unselected.
+# All Nets Unselected.
+# Net SQUARE Selected.
+# Net N00295 Selected.
+# Net N10500 Selected.
+# All Selected Wires Unprotected.
+# Command delete cmd detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command delete cmd will ignore pcb layer rule(s), mcm via rule(s)
+# All unprotected selected wires were deleted.
+# Current time = Wed Feb 12 18:59:04 2025
+# Total Conflicts: 0 (Cross: 0, Clear: 0, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 22 Connections 59 Unroutes 20
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 10, at vias 0 Total Vias 0
+# Percent Connected   66.10
+# Manhattan Length 54939.4300 Horizontal 29917.8600 Vertical 25021.5700
+# Routed Length 64180.4511 Horizontal 34915.4100 Vertical 29279.1000
+# Ratio Actual / Manhattan   1.1682
+# Unconnected Length 14392.5200 Horizontal 7892.5200 Vertical 6500.0000
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Command delete cmd detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command delete cmd will ignore pcb layer rule(s), mcm via rule(s)
+# All Components Unselected.
+# All Nets Unselected.
+# Current time = Wed Feb 12 18:59:04 2025
+# Nets Processed 23, Net Terminals 116
+# Signal Connections Created 11
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Layer BOTTOM Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Total Conflicts: 4 (Cross: 0, Clear: 4, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 23 Connections 76 Unroutes 11
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 10, at vias 0 Total Vias 0
+# Percent Connected   80.26
+# Manhattan Length 54865.4300 Horizontal 29861.1930 Vertical 25004.2370
+# Routed Length 71640.2115 Horizontal 39425.9300 Vertical 33168.1000
+# Ratio Actual / Manhattan   1.3057
+# Unconnected Length 7400.0000 Horizontal 4400.0000 Vertical 3000.0000
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Loading Do File C:/Users/smarsel/AppData/Local/Temp/#Taaaacv11256.tmp ...
+# All Components Unselected.
+# All Nets Unselected.
+# Net 0 Selected.
+set route_diagonal 0
+grid wire 0.010000 (direction x) (offset 0.000000)
+grid wire 0.010000 (direction y) (offset 0.000000)
+grid via 0.010000 (direction x) (offset 0.000000)
+grid via 0.010000 (direction y) (offset 0.000000)
+protect all wires
+# All Wires Protected.
+direction TOP horizontal
+unselect layer TOP
+# <<WARNING:>> IRoute: Interactive layer(s) disabled for autorouting: TOP
+unprotect layer_wires TOP
+# Wires on layer TOP were Unprotected.
+direction BOTTOM horizontal
+select layer BOTTOM
+unprotect layer_wires BOTTOM
+# Wires on layer BOTTOM were Unprotected.
+cost via -1
+# System default cost will be used.
+set turbo_stagger off
+limit outside -1
+rule pcb (patterns_allowed  trombone accordion)
+set pattern_stacking on
+rule pcb (sawtooth_amplitude -1 -1)
+rule pcb (sawtooth_gap -1)
+rule pcb (accordion_amplitude -1 -1)
+rule pcb (accordion_gap -1)
+rule pcb (trombone_run_length -1)
+rule pcb (trombone_gap -1)
+unprotect selected
+# All Selected Wires Unprotected.
+route 25 1
+# Command route detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command route will ignore pcb layer rule(s), mcm via rule(s)
+# Current time = Wed Feb 12 18:59:25 2025
+# 
+#    VIA     TOP  BOTTOM
+# 
+#    TOP  ------  VIA26 
+# BOTTOM  VIA26   ------
+# 
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Layer BOTTOM Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 23 Connections 76 Unroutes 11
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 10, at vias 0 Total Vias 0
+# Percent Connected   80.26
+# Manhattan Length 54865.4300 Horizontal 29861.1930 Vertical 25004.2370
+# Routed Length 71640.2115 Horizontal 39425.9300 Vertical 33168.1000
+# Ratio Actual / Manhattan   1.3057
+# Unconnected Length 7400.0000 Horizontal 4400.0000 Vertical 3000.0000
+# Start Route Pass 1 of 25
+# Routing 11 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 4 (Cross: 0, Clear: 4, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 0
+# Attempts 11 Successes 11 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 1 of 25
+# 4 bend points have been removed.
+# 0 bend points have been removed.
+# 1 bend points have been removed.
+# Start Route Pass 2 of 25
+# Routing 0 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 4 (Cross: 0, Clear: 4, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 0
+# Attempts 0 Successes 0 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:01
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 2 of 25
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:01
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Layer BOTTOM Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# ROUTING HISTORY ================================================================
+#     Pass     |   Conflicts |    |     |     |     |    |Red|      CPU Time     |
+#   Name   |No.| Cross| Clear|Fail|Unrte| Vias|XTalk|Len.| % |  Pass   |  Total  |
+#----------+---+------+------+----+-----+-----+-----+----+---+---------+---------|
+# Route    |  1|    53|     0|   0|   11|    0|    0|   0|  0|  0:00:00|  0:00:00|
+# Route    |  2|    36|     0|   0|   11|    0|    0|   0| 32|  0:00:00|  0:00:00|
+# Route    |  3|    32|     0|   0|   11|    0|    0|   0| 11|  0:00:00|  0:00:00|
+# Route    |  4|    22|     0|   0|   11|    0|    0|   0| 31|  0:00:00|  0:00:00|
+# Route    |  5|    12|     0|   0|   11|    0|    0|   0| 45|  0:00:00|  0:00:00|
+# Route    |  6|     7|     0|   0|   11|    0|    0|   0| 41|  0:00:00|  0:00:00|
+# Route    |  7|     1|     0|   0|   11|    0|    0|   0| 85|  0:00:00|  0:00:00|
+# Route    |  8|     0|     0|   0|   11|    0|    0|   0|100|  0:00:00|  0:00:00|
+# Clean    |  9|     0|     0|   0|   11|    0|    0|   0|   |  0:00:00|  0:00:00|
+# Clean    | 10|     0|     0|   0|   11|    0|    0|   0|   |  0:00:01|  0:00:01|
+# Delete   | 10|     0|     0|   0|   20|    0|    0|   0|   |  0:00:00|  0:00:01|
+# Read Rte | 10|     0|     4|   0|   11|    0|    0|   0|   |  0:00:00|  0:00:01|
+# Route    | 11|     0|     4|   0|    0|    0|    0|   0|  0|  0:00:00|  0:00:01|
+# Route    | 12|     0|     4|   0|    0|    0|    0|   0|  0|  0:00:00|  0:00:01|
+# Conflicts between polygon wires and fixed objects:   0
+# Stub Violations:   0
+# Net Order Violations:   0
+# Diffpair Uncoupled Length Violations:   0
+# Diffpair Phase Tolerance  Violations:   0
+# Total layerset violations:   0
+# Total layerset violations (exclude Fanout/Stagger/XNet Short side):   0
+# Overall Routing Time: 0:00:01
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 23 Connections 76 Unroutes 0
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 13, at vias 0 Total Vias 0
+# Percent Connected   94.74
+# Manhattan Length 54865.4300 Horizontal 29861.1930 Vertical 25004.2370
+# Routed Length 78860.6639 Horizontal 43712.4300 Vertical 36159.6000
+# Ratio Actual / Manhattan   1.4373
+# Unconnected Length   0.0000 Horizontal   0.0000 Vertical   0.0000
+clean 2
+# Command clean detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command clean will ignore pcb layer rule(s), mcm via rule(s)
+# Current time = Wed Feb 12 18:59:26 2025
+# 
+#    VIA     TOP  BOTTOM
+# 
+#    TOP  ------  VIA26 
+# BOTTOM  VIA26   ------
+# 
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# Layer BOTTOM Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=12.0000, Clearance=12.0000
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 23 Connections 76 Unroutes 0
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 13, at vias 0 Total Vias 0
+# Percent Connected   94.74
+# Manhattan Length 54865.4300 Horizontal 29861.1930 Vertical 25004.2370
+# Routed Length 78860.6639 Horizontal 43712.4300 Vertical 36159.6000
+# Ratio Actual / Manhattan   1.4373
+# Unconnected Length   0.0000 Horizontal   0.0000 Vertical   0.0000
+# Start Clean Pass 1 of 2
+# Routing 14 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# Total Conflicts: 4 (Cross: 0, Clear: 4, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 0
+# Attempts 14 Successes 14 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 1 of 2
+# Start Clean Pass 2 of 2
+# Routing 16 wires.
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# 0 bend points have been removed.
+# Total Conflicts: 4 (Cross: 0, Clear: 4, Xtalk: 0, Length: 0, Polygon Clear: 0 )
+# Total Unroutes: 0
+# Attempts 15 Successes 15 Failures 0 Vias 0
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# End Pass 2 of 2
+# Cpu Time = 0:00:00  Elapsed Time = 0:00:00
+# 
+# Design Rules --------------------------------------------
+# Via Grid 0.0100 with offset 0.0000
+# Layer TOP Off  Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Layer BOTTOM Horz Signal Wire Grid 0.0100 with offset 0.0000, Width=24.0000, Clearance=12.0000
+# Command check detected pcb layer rule(s), mcm via rule(s), which require the RouteADV license feature.
+# All unlicensed rules are being ignored.
+# Command check will ignore pcb layer rule(s), mcm via rule(s)
+# ROUTING HISTORY ================================================================
+#     Pass     |   Conflicts |    |     |     |     |    |Red|      CPU Time     |
+#   Name   |No.| Cross| Clear|Fail|Unrte| Vias|XTalk|Len.| % |  Pass   |  Total  |
+#----------+---+------+------+----+-----+-----+-----+----+---+---------+---------|
+# Route    |  1|    53|     0|   0|   11|    0|    0|   0|  0|  0:00:00|  0:00:00|
+# Route    |  2|    36|     0|   0|   11|    0|    0|   0| 32|  0:00:00|  0:00:00|
+# Route    |  3|    32|     0|   0|   11|    0|    0|   0| 11|  0:00:00|  0:00:00|
+# Route    |  4|    22|     0|   0|   11|    0|    0|   0| 31|  0:00:00|  0:00:00|
+# Route    |  5|    12|     0|   0|   11|    0|    0|   0| 45|  0:00:00|  0:00:00|
+# Route    |  6|     7|     0|   0|   11|    0|    0|   0| 41|  0:00:00|  0:00:00|
+# Route    |  7|     1|     0|   0|   11|    0|    0|   0| 85|  0:00:00|  0:00:00|
+# Route    |  8|     0|     0|   0|   11|    0|    0|   0|100|  0:00:00|  0:00:00|
+# Clean    |  9|     0|     0|   0|   11|    0|    0|   0|   |  0:00:00|  0:00:00|
+# Clean    | 10|     0|     0|   0|   11|    0|    0|   0|   |  0:00:01|  0:00:01|
+# Delete   | 10|     0|     0|   0|   20|    0|    0|   0|   |  0:00:00|  0:00:01|
+# Read Rte | 10|     0|     4|   0|   11|    0|    0|   0|   |  0:00:00|  0:00:01|
+# Route    | 11|     0|     4|   0|    0|    0|    0|   0|  0|  0:00:00|  0:00:01|
+# Route    | 12|     0|     4|   0|    0|    0|    0|   0|  0|  0:00:00|  0:00:01|
+# Clean    | 13|     0|     4|   0|    0|    0|    0|   0|   |  0:00:00|  0:00:01|
+# Clean    | 14|     0|     4|   0|    0|    0|    0|   0|   |  0:00:00|  0:00:01|
+# Conflicts between polygon wires and fixed objects:   0
+# Stub Violations:   0
+# Net Order Violations:   0
+# Diffpair Uncoupled Length Violations:   0
+# Diffpair Phase Tolerance  Violations:   0
+# Total layerset violations:   0
+# Total layerset violations (exclude Fanout/Stagger/XNet Short side):   0
+# Overall Routing Time: 0:00:01
+# 
+# Wiring Statistics ----------------- W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro\FUNCTION_GENERATOR_v2_rutado.dsn
+# Nets 23 Connections 76 Unroutes 0
+# Signal Layers 2 Power Layers 0
+# Wire Junctions 16, at vias 0 Total Vias 0
+# Percent Connected   94.74
+# Manhattan Length 54495.4300 Horizontal 29656.4360 Vertical 24838.9940
+# Routed Length 78670.2115 Horizontal 43579.9300 Vertical 36044.1000
+# Ratio Actual / Manhattan   1.4436
+# Unconnected Length   0.0000 Horizontal   0.0000 Vertical   0.0000
+write routes (changed_only) (reset_changed) C:/Users/smarsel/AppData/Local/Temp/#Taaaacw11256.tmp
+# Routing Written to File C:/Users/smarsel/AppData/Local/Temp/#Taaaacw11256.tmp
+quit

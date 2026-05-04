@@ -1,0 +1,236 @@
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   1  |
+|------------------------------------------------------------------------------|
+|  W:/CUARTO/dselec/functionGenerator/allegro/Bareboard.brd                    |
+|                                                    Wed Feb 12 12:43:41 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |                net     pins                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  0            pins ADDED TO this new net
+                                 C1.1           C2.1           C3.1           
+                                 C4.1           C8.1           C9.1           
+                                 J1.1           R2.1           R4.1           
+                                 R8.1           R11.1          R12.1          
+                                 U1.5           U1.10          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N00174       pins ADDED TO this new net
+                                 D1.2           D2.1           R9.2           
+                                 R10.1          S3.2           U1.14          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N00186       pins ADDED TO this new net
+                                 R7.1           R8.2           R9.1           
+                                 U1.13          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N00229       pins ADDED TO this new net
+                                 R5.1           R6.2           S1.2           
+                                 U1.9           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N00278       pins ADDED TO this new net
+                                 D1.1           D2.2           R7.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N00295       pins ADDED TO this new net
+                                 C5.2           C6.2           C7.2           
+                                 R5.2           U1.3           U1.8           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N00493       pins ADDED TO this new net
+                                 R12.2          R12.3          R13.2          
+                                 R13.3          S2.2           U1.12          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N00505       pins ADDED TO this new net
+                                 C10.1          C11.1          R13.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N01009       pins ADDED TO this new net
+                                 R1.1           R1.2           R2.2           
+                                 U1.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N01319       pins ADDED TO this new net
+                                 R3.1           U1.7           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N10488       pins ADDED TO this new net
+                                 C5.1           S1.4           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N10500       pins ADDED TO this new net
+                                 C7.1           S1.1           
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
+|------------------------------------------------------------------------------|
+|  W:/CUARTO/dselec/functionGenerator/allegro/Bareboard.brd                    |
+|                                                    Wed Feb 12 12:43:41 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |                net     pins                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  N10512       pins ADDED TO this new net
+                                 C6.1           S1.3           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N16679       pins ADDED TO this new net
+                                 C8.2           S2.3           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N16691       pins ADDED TO this new net
+                                 C9.2           S2.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N16966       pins ADDED TO this new net
+                                 C10.2          S3.3           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N16978       pins ADDED TO this new net
+                                 C11.2          S3.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  SINUS        pins ADDED TO this new net
+                                 J1.4           R10.2          R11.2          
+                                 U1.6           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  SQUARE       pins ADDED TO this new net
+                                 J1.3           R3.2           R4.2           
+                                 R6.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  TRIANGLE     pins ADDED TO this new net
+                                 J1.2           R1.3           U1.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  VCC          pins ADDED TO this new net
+                                 C1.2           C4.2           J1.6           
+                                 U1.4           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  VSS          pins ADDED TO this new net
+                                 C2.2           C3.2           J1.5           
+                                 U1.11          
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   3  |
+|------------------------------------------------------------------------------|
+|  W:/CUARTO/dselec/functionGenerator/allegro/Bareboard.brd                    |
+|                                                    Wed Feb 12 12:43:41 2025  |
+|------------------------------------------------------------------------------|
+| COMPONENT DEFINITION added to design                                         |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    device type                                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ 100SP1T1B4M2QE_SW100SP1T1B4M2QE
+ CON6_1_CONN6_CON6
+ C_CAP600_1.59N
+ C_CAP600_1N
+ C_CAP600_10N
+ C_CAP600_15.9N
+ C_CAP600_100N
+ C_CAP600_159N
+ D1N3063_TO46_D_D1N3063
+ POT_POT_1K
+ POT_POT_15.9K
+ R_RES400_1K
+ R_RES400_2K
+ R_RES400_10K
+ R_RES400_22K
+ R_RES400_100K
+ R_RES400_220K
+ SP3T_OS102011MS8QP1_SP3T
+ TL084_DIP14_3_TL084
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
+|------------------------------------------------------------------------------|
+|  W:/CUARTO/dselec/functionGenerator/allegro/Bareboard.brd                    |
+|                                                    Wed Feb 12 12:43:41 2025  |
+|------------------------------------------------------------------------------|
+| COMPONENTS ADDED to design                                                   |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        |    device type                                           |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ C1                  C_CAP600_100N         
+ C2                  C_CAP600_100N         
+ C3                  C_CAP600_100N         
+ C4                  C_CAP600_100N         
+ C5                  C_CAP600_159N         
+ C6                  C_CAP600_15.9N        
+ C7                  C_CAP600_1.59N        
+ C8                  C_CAP600_1N           
+ C9                  C_CAP600_10N          
+ C10                 C_CAP600_1N           
+ C11                 C_CAP600_10N          
+ D1                  D1N3063_TO46_D_D1N3063 
+ D2                  D1N3063_TO46_D_D1N3063 
+ J1                  CON6_1_CONN6_CON6     
+ R1                  POT_POT_1K            
+ R2                  R_RES400_1K           
+ R3                  R_RES400_2K           
+ R4                  R_RES400_1K           
+ R5                  R_RES400_100K         
+ R6                  R_RES400_10K          
+ R7                  R_RES400_220K         
+ R8                  R_RES400_10K          
+ R9                  R_RES400_22K          
+ R10                 R_RES400_2K           
+ R11                 R_RES400_1K           
+ R12                 POT_POT_15.9K         
+ R13                 POT_POT_15.9K         
+ S1                  SP3T_OS102011MS8QP1_SP3T 
+ S2                  100SP1T1B4M2QE_SW100SP1T1B4M2QE 
+ S3                  100SP1T1B4M2QE_SW100SP1T1B4M2QE 
+ U1                  TL084_DIP14_3_TL084   
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   5  |
+|------------------------------------------------------------------------------|
+|  W:/CUARTO/dselec/functionGenerator/allegro/Bareboard.brd                    |
+|                                                    Wed Feb 12 12:43:41 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ C1.2                           PRIM_FILE      .\pstchip.dat
+ C2.2                           PRIM_FILE      .\pstchip.dat
+ C3.2                           PRIM_FILE      .\pstchip.dat
+ C4.2                           PRIM_FILE      .\pstchip.dat
+ C5.2                           PRIM_FILE      .\pstchip.dat
+ C6.2                           PRIM_FILE      .\pstchip.dat
+ C7.2                           PRIM_FILE      .\pstchip.dat
+ C8.2                           PRIM_FILE      .\pstchip.dat
+ C9.2                           PRIM_FILE      .\pstchip.dat
+ C10.2                          PRIM_FILE      .\pstchip.dat
+ C11.2                          PRIM_FILE      .\pstchip.dat
+ D1.2                           PRIM_FILE      .\pstchip.dat
+ D2.2                           PRIM_FILE      .\pstchip.dat
+ J1.8                           PRIM_FILE      .\pstchip.dat
+ R1.2                           PRIM_FILE      .\pstchip.dat
+ R2.2                           PRIM_FILE      .\pstchip.dat
+ R3.2                           PRIM_FILE      .\pstchip.dat
+ R4.2                           PRIM_FILE      .\pstchip.dat
+ R5.2                           PRIM_FILE      .\pstchip.dat
+ R6.2                           PRIM_FILE      .\pstchip.dat
+ R7.2                           PRIM_FILE      .\pstchip.dat
+ R8.2                           PRIM_FILE      .\pstchip.dat
+ R9.2                           PRIM_FILE      .\pstchip.dat
+ R10.2                          PRIM_FILE      .\pstchip.dat
+ R11.2                          PRIM_FILE      .\pstchip.dat
+ R12.2                          PRIM_FILE      .\pstchip.dat
+ R13.2                          PRIM_FILE      .\pstchip.dat
+ S1.2                           PRIM_FILE      .\pstchip.dat
+ S2.3                           PRIM_FILE      .\pstchip.dat
+ S3.3                           PRIM_FILE      .\pstchip.dat
+ U1.3                           PRIM_FILE      .\pstchip.dat
+ U1.5                           PRIM_FILE      .\pstchip.dat
+ U1.10                          PRIM_FILE      .\pstchip.dat
+ U1.12                          PRIM_FILE      .\pstchip.dat
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   6  |
+|------------------------------------------------------------------------------|
+|  W:/CUARTO/dselec/functionGenerator/allegro/Bareboard.brd                    |
+|                                                    Wed Feb 12 12:43:41 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|------------------------------------------------------------------------------|
+|       Nets changed          :      85                                        |
+|       Comp definitions added:      19                                        |
+|       Components added      :      31                                        |
+|       Slot property added   :      34                                        |
+|                                                                              |
+|   Total ECO changes reported:     169                                        |
+|------------------------------------------------------------------------------|

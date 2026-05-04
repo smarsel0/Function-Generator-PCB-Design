@@ -1,0 +1,334 @@
+(ExpressProject "Function_Generator"
+  (ProjectVersion "19981106")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "C:\Cadence\SPB_17.2\tools\capture\library\pspice\analog.olb"
+        (DisplayName
+           "C:\Cadence\SPB_17.2\tools\capture\library\pspice\analog.olb")
+        (Type "Schematic Library"))
+      (File "C:\Cadence\SPB_17.2\tools\capture\library\pspice\breakout.olb"
+        (DisplayName
+           "C:\Cadence\SPB_17.2\tools\capture\library\pspice\breakout.olb")
+        (Type "Schematic Library"))
+      (File "C:\Cadence\SPB_17.2\tools\capture\library\pspice\source.olb"
+        (DisplayName
+           "C:\Cadence\SPB_17.2\tools\capture\library\pspice\source.olb")
+        (Type "Schematic Library"))
+      (File "C:\Cadence\SPB_17.2\tools\capture\library\pspice\sourcstm.olb"
+        (DisplayName
+           "C:\Cadence\SPB_17.2\tools\capture\library\pspice\sourcstm.olb")
+        (Type "Schematic Library"))
+      (File "C:\Cadence\SPB_17.2\tools\capture\library\pspice\special.olb"
+        (DisplayName
+           "C:\Cadence\SPB_17.2\tools\capture\library\pspice\special.olb")
+        (Type "Schematic Library"))
+      (File "..\encapsulados_switch\spdt_sw\1825255-1.olb"
+        (Type "Schematic Library"))
+      (File "..\encapsulados_switch\sp3t_sw\os103011ms8qp1.olb"
+        (Type "Schematic Library"))
+      (File "..\encapsulados_switch\spdt_sw\100sp1t1b4m2qe.olb"
+        (Type "Schematic Library")))
+    (NoModify)
+    (File "function_generator.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (ANNOTATE_Scope "0")
+    (ANNOTATE_Mode "0")
+    (ANNOTATE_Action "1")
+    (ANNOTATE_Reset_References_to_1 "FALSE")
+    (ANNOTATE_No_Page_Number_Change "TRUE")
+    (ANNOTATE_Property_Combine "{Value}{Source Package}")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE")
+    (Annotate_Page_Order "0")
+    (ANNOTATE_IncludeNonPrimitive "TRUE")
+    (ANNOTATE_PreserveDesignator "FALSE")
+    (ANNOTATE_PreserveUserEdits "FALSE")
+    (ANNOTATE_Refdes_Control_Required "FALSE")
+    (Update_Instace_for_External_Design "FALSE")
+    (Annotate_type "Default")
+    (width_pages "100")
+    (width_start "80")
+    (width_End "80")
+    (BOM_Scope "0")
+    (BOM_Mode "1")
+    (BOM_Report_File
+       "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.BOM")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0
+       "{Item}\t{Quantity}\t{Reference}\t{Value}\t {PCB Footprint}")
+    (BOM_Header "Item\tQuantity\tReference\tPart\t PCB_Footprint")
+    (BOM_Include_File
+       "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.INC")
+    (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (Open_BOM_in_Excel "FALSE")
+    (BOM_View_Output "FALSE")
+    (CrossRef_Scope "0")
+    (Crossref__Mode "1")
+    (CrossRef_Sorting "0")
+    (CrossRef_Destination_File
+       "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.XRF")
+    (Crossref__Outputtype "0")
+    (CrossRef_XY "TRUE")
+    (CrossRef_Unused "TRUE")
+    (XRF_View_Output "TRUE")
+    (Netlist_TAB "0")
+    ("Create Allegro Netlist" "TRUE")
+    ("Allegro Netlist Directory" "allegro")
+    ("View Allegro Netlist Files" "FALSE")
+    ("Allegro Netlist Create DCF File" "FALSE")
+    ("Update Allegro Board" "TRUE")
+    ("Allegro Netlist Input Board File"
+       "W:\CUARTO\dselec\functionGenerator\allegro\FUNCTION_GENERATOR_v1.brd")
+    ("Allegro Netlist Output Board File"
+       "allegro\FUNCTION_GENERATOR_v1_C_Desacoplo.brd")
+    ("Allegro Netlist Remove Etch" "TRUE")
+    ("Allegro Netlist Place Changed Component" "ALWAYS_REPLACE")
+    ("Allegro Netlist Open Board in Allegro" "ORCAD")
+    ("Allegro Setup Backup Versions" "3")
+    ("Allegro Setup Ignore Constraints" "FALSE")
+    ("Allegro Setup Part Type Length" "31")
+    ("Allegro Netlist Combine Property String" "PCB Footprint")
+    ("Allegro Netlist Ignore Fixed Property" "FALSE")
+    ("Allegro Netlist User Defined Property" "FALSE"))
+  (Folder "Outputs"
+    (File ".\function_generator-pspicefiles\schematic1\schematic1.net"
+      (Type "Report"))
+    (File
+       ".\function_generator-pspicefiles\function_generator\function_generator.net"
+      (Type "Report"))
+    (File ".\function_generator.bom"
+      (Type "Report"))
+    (File ".\function_generator.xrf"
+      (Type "Report"))
+    (File ".\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "PSpice Resources"
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User))
+    (Folder "Simulation Profiles"
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\function_generator-pspicefiles\function_generator\bias.sim"
+        (DisplayName "Function_Generator-bias")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\function_generator-pspicefiles\function_generator\trans_osc_wien.sim"
+        (DisplayName "Function_Generator-Trans_Osc_Wien")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\function_generator-pspicefiles\function_generator\param_1khz_10khz.sim"
+        (DisplayName "Function_Generator-Param_1kHz_10kHz")
+        (Type "PSpice Profile"))
+      (ActiveProfile
+         ".\function_generator-pspicefiles\function_generator\trans_osc_wien.sim")))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (PartMRUSelector
+    (POT
+      (FullPartName "POT.Normal")
+      (LibraryName
+         "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\BREAKOUT.OLB")
+      (DeviceIndex "0"))
+    (D1N3063
+      (FullPartName "D1N3063.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\DIODE.OLB")
+      (DeviceIndex "0"))
+    (0
+      (LibraryName
+         "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\SOURCE.OLB")
+      (DeviceIndex "0"))
+    (C
+      (FullPartName "C.Normal")
+      (LibraryName
+         "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (100SP1T1B4M2QE
+      (FullPartName "100SP1T1B4M2QE.Normal")
+      (LibraryName
+         "W:\CUARTO\DSELEC\ENCAPSULADOS_SWITCH\SPDT_SW\100SP1T1B4M2QE.OLB")
+      (DeviceIndex "0"))
+    (SP3T
+      (FullPartName "SP3T.Normal")
+      (LibraryName
+         "W:\CUARTO\DSELEC\ENCAPSULADOS_SWITCH\SP3T_SW\OS103011MS8QP1.OLB")
+      (DeviceIndex "0"))
+    (1825255-1
+      (FullPartName "1825255-1.Normal")
+      (LibraryName "W:\CUARTO\DSELEC\ENCAPSULADOS_SWITCH\SPDT_SW\1825255-1.OLB")
+      (DeviceIndex "0"))
+    (PARAM
+      (FullPartName "PARAM.Normal")
+      (LibraryName
+         "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\SPECIAL.OLB")
+      (DeviceIndex "0"))
+    (1RSW3
+      (FullPartName "1RSW3.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (C_elect
+      (FullPartName "C_elect.Normal")
+      (LibraryName
+         "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (CON8
+      (FullPartName "CON8.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (SW_T_SPDT
+      (FullPartName "SW_T_SPDT.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (D1N5765
+      (FullPartName "D1N5765.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\DIODE.OLB")
+      (DeviceIndex "0"))
+    (D1N4148
+      (FullPartName "D1N4148.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\DIODE.OLB")
+      (DeviceIndex "0"))
+    (1N4500
+      (FullPartName "1N4500.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\DIODE.OLB")
+      (DeviceIndex "0"))
+    (CON6
+      (FullPartName "CON6.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (CON4
+      (FullPartName "CON4.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName
+         "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (TL082
+      (FullPartName "TL082.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\OPAMP.OLB")
+      (DeviceIndex "0"))
+    (TL084
+      (FullPartName "TL084.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\OPAMP.OLB")
+      (DeviceIndex "0"))
+    (LM318
+      (FullPartName "LM318.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\OPAMP.OLB")
+      (DeviceIndex "0"))
+    (VCC
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (SW KEY-SPDT
+      (FullPartName "SW KEY-SPDT.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (SW DIP-2
+      (FullPartName "SW DIP-2.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (LM393
+      (FullPartName "LM393.Normal")
+      (LibraryName "C:\CADENCE\SPB_17.2\TOOLS\CAPTURE\LIBRARY\PSPICE\OPAMP.OLB")
+      (DeviceIndex "0")))
+  (LastUsedLibraryBrowseDirectory "C:\Cadence\SPB_17.2\tools\capture\library")
+  (MPSSessionName "smarsel")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "W:\CUARTO\dselec\functionGenerator\function_generator.dsn")
+      (Path "Design Resources"
+         "W:\CUARTO\dselec\functionGenerator\function_generator.dsn"
+         "Function_Generator")
+      (Path "Design Resources"
+         "W:\CUARTO\dselec\functionGenerator\function_generator.dsn"
+         "Amplificador_Triangular")
+      (Path "Design Resources"
+         "W:\CUARTO\dselec\functionGenerator\function_generator.dsn"
+         "Comparador")
+      (Path "Design Resources"
+         "W:\CUARTO\dselec\functionGenerator\function_generator.dsn"
+         "Integrador")
+      (Path "Design Resources"
+         "W:\CUARTO\dselec\functionGenerator\function_generator.dsn"
+         "Oscilador_Wien")
+      (Path "Design Resources" "Library")
+      (Path "Outputs")
+      (Path "PSpice Resources")
+      (Path "PSpice Resources" "Simulation Profiles")
+      (Select "Design Resources"
+         "W:\CUARTO\dselec\functionGenerator\function_generator.dsn"
+         "Function_Generator"))
+    (HierarchyView
+      (Path "Function_Generator")
+      (Path "Function_Generator" "COMP1 (COMPARADOR)")
+      (Path "Function_Generator" "INT1 (INTEGRADOR)")
+      (Path "Function_Generator" "OSC_WIEN1 (OSCILADOR_WIEN)"))
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 420"))
+      (Tab 1))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 52 1508 52 511")
+        (Scroll "32 232")
+        (Zoom "202")
+        (Occurrence "/"))
+      (Path "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.DSN")
+      (Schematic "Function_Generator")
+      (Page "PAGE1"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1534 78 529")
+        (Scroll "-39 116")
+        (Zoom "137")
+        (Occurrence "/Osc_Wien1"))
+      (Path "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.DSN")
+      (Schematic "Oscilador_Wien")
+      (Page "PAGE1"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 130 1472 130 581")
+        (Scroll "0 0")
+        (Zoom "167")
+        (Occurrence "/Comp1"))
+      (Path "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.DSN")
+      (Schematic "Comparador")
+      (Page "PAGE1"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 156 1498 156 607")
+        (Scroll "0 0")
+        (Zoom "145")
+        (Occurrence "/Int1"))
+      (Path "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.DSN")
+      (Schematic "Integrador")
+      (Page "PAGE1"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 26 1368 26 477")
+        (Scroll "61 61")
+        (Zoom "194")
+        (Occurrence "/Int1/Amp_I1"))
+      (Path "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR.DSN")
+      (Schematic "Amplificador_Triangular")
+      (Page "PAGE1")))
+  (ISPCBBASICLICENSE "false"))

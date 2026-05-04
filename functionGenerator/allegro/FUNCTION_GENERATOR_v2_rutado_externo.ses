@@ -1,0 +1,329 @@
+(session W:\CUARTO\dselec\functionGenerator\allegro\FUNCTION_GENERATOR_v2_rutado_externo.ses
+# Session file created by Allegro PCB Router v17-2-51 made 2019/01/15 at 11:46:29
+ (base_design W:\CUARTO\dselec\functionGenerator\allegro\FUNCTION_GENERATOR_v2_rutado_externo.dsn)
+ (history
+  (self
+   (created_time Feb 12 18:09:13 2025 )
+  )
+ )
+ (routes 
+# Routes file created by Allegro PCB Router v17-2-51 made 2019/01/15 at 11:46:29
+  (resolution MIL 1000)
+  (parser
+   (host_cad allegro)
+   (host_version 3796443_6/11/2019)
+   (constant board_name W:/CUARTO/dselec/FUNCTIONGENERATOR/allegro/FUNCTION_GENERATOR_v2_rutado_externo.brd )
+   (constant pcb_xhi 3250 )
+   (constant pcb_xlo -750 )
+   (constant pcb_yhi 3400 )
+   (constant pcb_ylo 350 )
+   (write_resolution M 1000)
+  )
+  (structure_out
+   (layer TOP (type signal)
+   )
+   (layer BOTTOM (type signal)
+   )
+   (control
+     (roundoff_rotation on)
+   )
+  )
+  (library_out
+  (padstack VIA26 
+   (shape (circ TOP 26000 0 0))
+   (shape (circ BOTTOM 26000 0 0))
+   (shape (circ TOP 12000 0 0))
+   (shape (circ BOTTOM 12000 0 0))
+   (shape (circ power 12000 0 0))
+  )
+  )
+  (network_out
+   (Net 0 
+   (wire (path TOP 24000  1100000 1850000 1100000 1940000)
+    (connect (terminal pin U1-5) (terminal wire))
+   )
+   (wire (path TOP 24000  1100000 1600000 1250000 1600000)
+    (connect (terminal wire) (terminal pin C1-1))
+   )
+   (wire (path BOTTOM 24000  450000 2943500 -93500 2943500 -150000 3000000)
+    (connect (terminal wire) (terminal pin R8-1))
+   )
+   (wire (path BOTTOM 24000  750000 2950000 696000 2950000 689500 2943500
+     450000 2943500)
+    (connect (terminal pin R12-1) (terminal wire))
+   )
+   (wire (path TOP 24000  800000 700000 1100000 1000000 1100000 1600000)
+    (connect (terminal pin C7-1) (terminal wire))
+   )
+   (wire (path TOP 24000  1100000 1850000 1100000 1600000)
+    (connect (terminal pin U1-5) (terminal wire))
+   )
+   (wire (path TOP 24000  1100000 1940000 1460000 1940000 1550000 1850000)
+    (connect (terminal wire) (terminal pin R2-1))
+   )
+   (wire (path TOP 24000  1100000 2150000 1100000 1940000)
+    (connect (terminal pin U1-10) (terminal wire))
+   )
+   (wire (path BOTTOM 24000  750000 2950000 829000 2950000 1124000 2655000
+     1124000 2400000)
+    (connect (terminal pin R12-1) (terminal wire))
+   )
+   (wire (path BOTTOM 24000  450000 2943500 450000 3000000)
+    (connect (terminal wire) (terminal pin R11-1))
+   )
+   (wire (path TOP 24000  1250000 2400000 1776000 2400000 1800000 2424000)
+    (connect (terminal pin C2-1) (terminal wire))
+   )
+   (wire (path TOP 24000  800000 700000 450000 700000)
+    (connect (terminal pin C7-1) (terminal pin C6-1))
+   )
+   (wire (path TOP 24000  1800000 2424000 1800000 2650000)
+    (connect (terminal wire) (terminal pin R4-1))
+   )
+   (wire (path BOTTOM 24000  1250000 2400000 1124000 2400000)
+    (connect (terminal pin C2-1) (terminal wire))
+   )
+   (wire (path TOP 24000  1800000 2424000 2476000 2424000 2700000 2200000)
+    (connect (terminal wire) (terminal pin J1-1))
+   )
+   (wire (path BOTTOM 24000  1100000 2150000 1100000 2376000 1124000 2400000)
+    (connect (terminal pin U1-10) (terminal wire))
+   )
+   )
+   (Net N00174 
+   (wire (path TOP 12000  200000 1800000 -50000 2050000 -50000 2300000)
+    (connect (terminal pin S3-2) (terminal pin D2-1))
+   )
+   (wire (path TOP 12000  200000 1800000 298000 1898000 448000 1898000
+     700000 2150000)
+    (connect (terminal pin S3-2) (terminal pin U1-14))
+   )
+   (wire (path BOTTOM 12000  -350000 3000000 -275500 3074500 175500 3074500
+     250000 3000000)
+    (connect (terminal pin R9-2) (terminal pin R10-1))
+   )
+   (wire (path BOTTOM 12000  -50000 2300000 -117000 2367000 -299500 2367000)
+    (connect (terminal pin D2-1) (terminal wire))
+   )
+   (wire (path BOTTOM 12000  -299500 2367000 -330000 2367000 -350000 2347000
+     -350000 2300000)
+    (connect (terminal wire) (terminal pin D1-2))
+   )
+   (wire (path BOTTOM 12000  -350000 3000000 -299500 2949500 -299500 2367000)
+    (connect (terminal pin R9-2) (terminal wire))
+   )
+   )
+   (Net N00186 
+   (wire (path TOP 12000  -150000 2600000 50000 2600000)
+    (connect (terminal pin R8-2) (terminal pin R7-1))
+   )
+   (wire (path TOP 12000  -150000 2600000 -350000 2600000)
+    (connect (terminal pin R8-2) (terminal pin R9-1))
+   )
+   (wire (path BOTTOM 12000  50000 2600000 307000 2343000 607000 2343000
+     800000 2150000)
+    (connect (terminal pin R7-1) (terminal pin U1-13))
+   )
+   )
+   (Net N00229 
+   (wire (path BOTTOM 12000  2050000 2650000 1816000 2416000 1814500 2416000
+     1624500 2226000 1624500 2047000)
+    (connect (terminal pin R6-2) (terminal via))
+   )
+   (wire (path TOP 12000  2050000 2650000 2250000 2850000 2250000 3050000)
+    (connect (terminal pin R6-2) (terminal pin R5-1))
+   )
+   (wire (path TOP 12000  1624500 2047000 1624500 1850500 1549500 1775500
+     1482500 1775500 1354000 1904000 1183250 1904000 1152000 1872750
+     1152000 1822290 1312000 1662290 1637710 1662290 1700000 1600000)
+    (connect (terminal via) (terminal pin S1-2))
+   )
+   (wire (path TOP 12000  1624500 2047000 1303000 2047000 1200000 2150000)
+    (connect (terminal via) (terminal pin U1-9))
+   )
+   (via VIA26 1624500 2047000)
+   )
+   (Net N00278 
+   (wire (path TOP 12000  50000 2300000 124500 2374500 124500 2925500
+     50000 3000000)
+    (connect (terminal pin D2-2) (terminal pin R7-2))
+   )
+   (wire (path TOP 12000  50000 2300000 7000 2343000 -207000 2343000
+     -250000 2300000)
+    (connect (terminal pin D2-2) (terminal pin D1-1))
+   )
+   )
+   (Net N00295 
+   (wire (path BOTTOM 12000  1300000 2150000 1354000 2204000 1354000 2476500
+     1584000 2706500 2193500 2706500 2250000 2650000)
+    (connect (terminal pin U1-8) (terminal pin R5-2))
+   )
+   (wire (path TOP 12000  1550000 1300000 1900000 1300000)
+    (connect (terminal pin C4-2) (terminal pin C5-2))
+   )
+   (wire (path TOP 12000  1200000 1300000 1550000 1300000)
+    (connect (terminal pin C3-2) (terminal pin C4-2))
+   )
+   (wire (path BOTTOM 12000  1200000 1300000 1200000 1401000 1055000 1546000
+     636000 1546000 596000 1586000 596000 1833000 661000 1898000
+     852000 1898000 900000 1850000)
+    (connect (terminal pin C3-2) (terminal pin U1-3))
+   )
+   (wire (path BOTTOM 12000  1300000 2150000 1248000 2098000 1248000 1827000
+     1223000 1802000 948000 1802000 900000 1850000)
+    (connect (terminal pin U1-8) (terminal pin U1-3))
+   )
+   )
+   (Net N00493 
+   (wire (path TOP 12000  1200000 2850000 850000 2850000)
+    (connect (terminal pin R13-3) (terminal pin R12-3))
+   )
+   (wire (path TOP 12000  1200000 2850000 1250000 2850000 1300000 2900000
+     1300000 2950000)
+    (connect (terminal pin R13-3) (terminal pin R13-2))
+   )
+   (wire (path TOP 12000  850000 2850000 800000 2850000 750000 2800000
+     750000 2750000)
+    (connect (terminal pin R12-3) (terminal pin R12-2))
+   )
+   (wire (path BOTTOM 12000  900000 2150000 828010 2078010 27630 2078010
+     -57370 1993010 -57370 1992630 -250000 1800000)
+    (connect (terminal pin U1-12) (terminal pin S2-2))
+   )
+   (wire (path TOP 12000  900000 2150000 780000 2270000 708000 2270000
+     578000 2400000 578000 2578000 750000 2750000)
+    (connect (terminal pin U1-12) (terminal pin R12-2))
+   )
+   )
+   (Net N00505 
+   (wire (path TOP 12000  100000 700000 412000 1012000 583000 1012000
+     1048000 1477000 1048000 2498000 1300000 2750000)
+    (connect (terminal pin C9-1) (terminal pin R13-1))
+   )
+   (wire (path TOP 12000  100000 700000 -250000 700000)
+    (connect (terminal pin C9-1) (terminal pin C8-1))
+   )
+   )
+   (Net N01009 
+   (wire (path TOP 12000  1800000 2200000 1750000 2250000 1550000 2250000)
+    (connect (terminal pin R1-1) (terminal pin R2-2))
+   )
+   (wire (path TOP 12000  1800000 2200000 1800000 2000000)
+    (connect (terminal pin R1-1) (terminal pin R1-2))
+   )
+   (wire (path BOTTOM 12000  1800000 2000000 1566000 1766000 884000 1766000
+     800000 1850000)
+    (connect (terminal pin R1-2) (terminal pin U1-2))
+   )
+   )
+   (Net N01319 
+   (wire (path BOTTOM 12000  1600000 2650000 1420000 2470000 1420000 1970000
+     1300000 1850000)
+    (connect (terminal pin R3-1) (terminal pin U1-7))
+   )
+   )
+   (Net N10488 
+   (wire (path BOTTOM 12000  1542520 1600000 1542520 1492480 1445560 1395520
+     1445560 945560 1200000 700000)
+    (connect (terminal pin S1-4) (terminal pin C3-1))
+   )
+   )
+   (Net N10500 
+   (wire (path BOTTOM 12000  1857480 1600000 1857480 1556250 1852000 1550770
+     1852000 748000 1900000 700000)
+    (connect (terminal pin S1-1) (terminal pin C5-1))
+   )
+   )
+   (Net N10512 
+   (wire (path BOTTOM 12000  1621260 1600000 1621260 771260 1550000 700000)
+    (connect (terminal pin S1-3) (terminal pin C4-1))
+   )
+   )
+   (Net N16679 
+   (wire (path TOP 12000  -250000 1614960 -55040 1420000 330000 1420000
+     450000 1300000)
+    (connect (terminal pin S2-3) (terminal pin C6-2))
+   )
+   )
+   (Net N16691 
+   (wire (path TOP 12000  800000 1300000 608000 1492000 215630 1492000
+     -129370 1837000 -129370 1864410 -250000 1985040)
+    (connect (terminal pin C7-2) (terminal pin S2-1))
+   )
+   )
+   (Net N16966 
+   (wire (path BOTTOM 12000  200000 1614960 200000 1328000 100000 1228000
+     -178000 1228000 -250000 1300000)
+    (connect (terminal pin S3-3) (terminal pin C8-2))
+   )
+   )
+   (Net N16978 
+   (wire (path BOTTOM 12000  200000 1985040 100000 1885040 100000 1300000)
+    (connect (terminal pin S3-1) (terminal pin C9-2))
+   )
+   )
+   (Net SINUS 
+   (wire (path BOTTOM 12000  1200000 1850000 1048000 2002000 1048000 2170000
+     618000 2600000 450000 2600000)
+    (connect (terminal pin U1-6) (terminal pin R11-2))
+   )
+   (wire (path TOP 12000  450000 2600000 250000 2600000)
+    (connect (terminal pin R11-2) (terminal pin R10-2))
+   )
+   (wire (path TOP 12000  1200000 1850000 1357000 1693000 2607000 1693000
+     2700000 1600000)
+    (connect (terminal pin U1-6) (terminal pin J1-4))
+   )
+   )
+   (Net SQUARE 
+   (wire (path BOTTOM 12000  2050000 3050000 2231500 2868500 2232500 2868500
+     2372500 2728500 2372500 2127500 2700000 1800000)
+    (connect (terminal pin R6-1) (terminal pin J1-3))
+   )
+   (wire (path TOP 12000  2050000 3050000 1800000 3050000)
+    (connect (terminal pin R6-1) (terminal pin R4-2))
+   )
+   (wire (path TOP 12000  1800000 3050000 1600000 3050000)
+    (connect (terminal pin R4-2) (terminal pin R3-2))
+   )
+   )
+   (Net TRIANGLE 
+   (wire (path BOTTOM 12000  1900000 2100000 1900000 2031000 1605000 1736000
+     814000 1736000 700000 1850000)
+    (connect (terminal pin R1-3) (terminal pin U1-1))
+   )
+   (wire (path TOP 12000  1900000 2100000 2600000 2100000 2700000 2000000)
+    (connect (terminal pin R1-3) (terminal pin J1-2))
+   )
+   )
+   (Net VCC 
+   (wire (path BOTTOM 24000  1000000 1654000 704000 1654000 650000 1600000)
+    (connect (terminal via) (terminal pin C1-2))
+   )
+   (wire (path BOTTOM 24000  1000000 1654000 1037000 1691000 2063450 1691000
+     2188450 1566000 2188450 1565000 2553450 1200000 2700000 1200000)
+    (connect (terminal via) (terminal pin J1-6))
+   )
+   (wire (path TOP 24000  1000000 1654000 1000000 1850000)
+    (connect (terminal via) (terminal pin U1-4))
+   )
+   (via VIA26 1000000 1654000)
+   )
+   (Net VSS 
+   (wire (path TOP 24000  1153000 1400000 2700000 1400000)
+    (connect (terminal via) (terminal pin J1-5))
+   )
+   (wire (path BOTTOM 24000  1000000 2150000 892010 2042010 761000 2042010
+     536000 1817010 536000 1600000 736000 1400000 1153000 1400000)
+    (connect (terminal pin U1-11) (terminal via))
+   )
+   (wire (path TOP 24000  1000000 2150000 750000 2400000 650000 2400000)
+    (connect (terminal pin U1-11) (terminal pin C2-2))
+   )
+   (via VIA26 1153000 1400000)
+   )
+  )
+ (test_points
+ )
+ )
+)

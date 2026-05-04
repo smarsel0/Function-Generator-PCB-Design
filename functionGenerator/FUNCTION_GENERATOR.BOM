@@ -1,0 +1,33 @@
+  Revised: Wednesday, February 12, 2025
+          Revision: 
+
+
+
+
+
+
+
+Bill Of Materials       February 14,2025      1:48:19	Page1
+
+Item	Quantity	Reference	Part	 PCB_Footprint
+______________________________________________
+
+1	2	C1,C2	100n	 cap600
+2	1	C3	159n	 cap600
+3	1	C4	15.9n	 cap600
+4	1	C5	1.59n	 cap600
+5	2	C6,C8	1n	 cap600
+6	2	C7,C9	10n	 cap600
+7	2	D1,D2	D1N3063	 to46_d
+8	1	J1	CON6	 conn6
+9	1	R1	1K	 POT
+10	3	R2,R4,R11	1k	 res400
+11	2	R3,R10	2k	 res400
+12	1	R5	100k	 res400
+13	2	R6,R8	10k	 res400
+14	1	R7	220k	 res400
+15	1	R9	22k	 res400
+16	2	R12,R13	15.9k	 POT
+17	1	S1	SP3T	 OS102011MS8QP1
+18	2	S2,S3	100SP1T1B4M2QE	 SW100SP1T1B4M2QE
+19	1	U1	TL084	 dip14_3

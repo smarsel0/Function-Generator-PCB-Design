@@ -1,0 +1,7 @@
+STATUS: PSpice Model Import Wizard for "Capture" (17.2.0.d001)
+STATUS:  
+   INFO: OLB driven flow
+   INFO: Input File: W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR00.olb
+   INFO: Symbol Name: TL084_1
+  ERROR: Symbol "TL084_1" not found in symbol library "W:\CUARTO\DSELEC\FUNCTIONGENERATOR\FUNCTION_GENERATOR00.olb".
+STATUS: 1 Error messages, 0 Warning messages
